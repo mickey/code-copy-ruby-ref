@@ -64,9 +64,9 @@
   },
   "devDependencies": {
     "@types/mocha": "^2.2.42",
-    "@types/node": "^8.10.25",
+    "@types/node": "^12.20.55",
     "tslint": "^5.8.0",
-    "typescript": "^2.6.1",
+    "typescript": "^3.9.10",
     "vscode": "^1.1.21"
   },
   "overrides": {
